@@ -1,21 +1,36 @@
-# Ragula Rohith Kumar
+# Hi, I'm Rohith 👋
 
-I build voice AI agents in Python: real-time apps that listen, reason with an LLM, call tools and speak back.
+**Python developer building AI you can talk to.** My projects are voice agents: apps that listen, work out a reply with an LLM, and answer out loud.
 
-## Projects
+## Main project: [ArcNova](https://github.com/rohithkumar20211/murf-voice-agent)
 
-### [ArcNova Voice Assistant](https://github.com/rohithkumar20211/murf-voice-agent)
-A browser-based voice assistant built with FastAPI. It streams microphone audio over WebSockets to AssemblyAI for transcription, generates replies with Google Gemini, and speaks them using Murf text-to-speech. It also has news and weather skills.
+A voice assistant that runs in the browser and has the personality of a certain billionaire inventor.
 
-`Python` `FastAPI` `WebSockets` `Gemini` `AssemblyAI`
+> 🎙️ Your voice → **AssemblyAI** (speech to text) → **Gemini** (writes the reply) → **Murf** (text to speech) → 🔊 Spoken reply
+>
+> All connected by a FastAPI server over WebSockets.
 
-### [10 Days of Voice Agents](https://github.com/rohithkumar20211/ten-days-of-voice-agents-2025)
-Voice agents built on LiveKit for Murf AI's November 2025 challenge, starting from the organizers' template. They include a coding tutor with three learning modes, a fraud-alert agent, a grocery-ordering assistant and a sales lead qualifier.
+- **Live conversation:** your words are transcribed as you speak, and the reply appears as it's being written.
+- **Memory:** earlier messages in a session are sent with each new one, so follow-up questions make sense.
+- **Useful answers:** it can look up news, weather and air quality.
+- **Security:** changing API keys on a deployed server requires an admin token, and the status page never shows any part of a key.
+- **Tests:** 21 automated tests cover chat memory, file uploads and access to settings.
 
-`Python` `LiveKit Agents` `Gemini` `Deepgram` `Murf Falcon`
+## Nine agents from a 10-day challenge
 
-## Tools
+For [Murf AI's November 2025 challenge](https://github.com/rohithkumar20211/ten-days-of-voice-agents-2025), I built a series of voice agents on LiveKit, starting from the organizers' template. Four of them:
 
-- **Languages:** Python, JavaScript, HTML/CSS
-- **Backend:** FastAPI, WebSockets, Pydantic
-- **Voice and AI:** LiveKit Agents, Google Gemini, AssemblyAI, Deepgram, Murf
+| Agent | What it does |
+| --- | --- |
+| 🎓 **Coding tutor** | Teaches concepts in three learning modes and tracks mastery |
+| 🛡️ **Fraud alert** | Verifies the customer, reviews a suspicious transaction and records the outcome |
+| 🛒 **Grocery ordering** | Manages a cart, adds the ingredients for a recipe and places the order |
+| 💼 **Sales rep** | Answers common questions and collects lead details |
+
+## Toolbox
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python, JavaScript, HTML/CSS |
+| **Backend** | FastAPI, WebSockets, Pydantic, pytest |
+| **Voice and AI** | LiveKit Agents, Google Gemini, AssemblyAI, Deepgram, Murf |
