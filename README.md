@@ -1,4 +1,4 @@
-# Hi, I'm Rohith 👋
+# Hi, I'm Rohith 
 
 **Python developer building AI you can talk to.** My projects are voice agents: apps that listen, work out a reply with an LLM, and answer out loud.
 
