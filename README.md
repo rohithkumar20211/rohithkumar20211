@@ -8,7 +8,7 @@ A voice assistant that runs in the browser and has the personality of a certain 
 
 > 🎙️ Your voice → **AssemblyAI** (speech to text) → **Gemini** (writes the reply) → **Murf** (text to speech) → 🔊 Spoken reply
 >
-> All connected by a FastAPI server over WebSockets.
+> A FastAPI server runs each step and exchanges live audio and text with the browser over a WebSocket.
 
 - **Live conversation:** your words are transcribed as you speak, and the reply appears as it's being written.
 - **Memory:** earlier messages in a session are sent with each new one, so follow-up questions make sense.
